@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsabilidad - Animación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>El Camino de la Responsabilidad</h1>
+            <p id="timer">00:00 / 00:40</p>
+        </header>
+
+        <main>
+            <div class="canvas-container">
+                <canvas id="animationCanvas"></canvas>
+                <div id="overlay">
+                    <h2 id="sceneText">Cargando...</h2>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="playBtn" class="primary-btn">Iniciar Animación</button>
+                <button id="resetBtn" class="secondary-btn">Reiniciar</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Una animación sobre el poder de tomar acción</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
